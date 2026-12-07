@@ -1,8 +1,8 @@
 # Roadmap
-Todas las tareas están pendientes. Autorizar una a la vez. Las fases F05 y F06 agrupan conversión/integración y guía respectivamente. Los objetivos son propuestas, no resultados.
+F00-01 está hecha. El resto sigue pendiente. Autorizar una a la vez. Las fases F05 y F06 agrupan conversión/integración y guía respectivamente. Los objetivos son propuestas, no resultados.
 
 ## F00 — Preparación del entorno
-- [ ] [F00-01 — Inspeccionar e inicializar repositorio](../tasks/phase-00/F00-01.md)
+- [x] [F00-01 — Inspeccionar e inicializar repositorio](../tasks/phase-00/F00-01.md)
 - [ ] [F00-02 — Revisar documentación](../tasks/phase-00/F00-02.md)
 - [ ] [F00-03 — Configurar Python](../tasks/phase-00/F00-03.md)
 - [ ] [F00-04 — Verificar Xcode y dispositivo](../tasks/phase-00/F00-04.md)
