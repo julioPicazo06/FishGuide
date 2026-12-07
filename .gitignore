@@ -1,0 +1,34 @@
+# macOS / IDE
+.DS_Store
+.idea/
+*.xcuserstate
+xcuserdata/
+DerivedData/
+.build/
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+# Secrets
+.env
+.env.*
+!.env.example
+# Large artifacts
+ml/datasets/raw/*
+!ml/datasets/raw/.gitkeep
+ml/datasets/processed/*
+!ml/datasets/processed/.gitkeep
+models/pretrained/*
+!models/pretrained/.gitkeep
+models/checkpoints/*
+!models/checkpoints/.gitkeep
+models/exports/*
+!models/exports/.gitkeep
+*.mlmodelc/
+*.pt
+*.pth
+# Explicitly review model redistribution before committing iOS model assets

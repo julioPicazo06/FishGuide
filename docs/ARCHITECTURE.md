@@ -1,0 +1,8 @@
+# Arquitectura
+Monorepo: `ml/` PyCharm, `ios/` Xcode, `models/` intercambio, `catalog/` datos, `docs/` y `tasks/` coordinación. Git único en raíz.
+Python 3.11 candidato (validar compatibilidad), PyTorch, Torchvision, Pillow, NumPy, pandas, matplotlib, scikit-learn, Jupyter, coremltools. Colab para entrenar y Mac para validar/exportar según compatibilidad. No hay servidor Python en producción.
+SwiftUI -> ClassifierViewModel -> protocolo ImageClassifier -> CoreMLClassifier (Vision/Core ML). PhotosPicker -> imagen orientada -> preprocesamiento -> inferencia -> resultados top-3 -> ficha por ID estable. Mantener UI independiente del modelo; no añadir paquetes externos sin necesidad. SwiftData opcional para favoritos; catálogo JSON inicial. Verificar deployment target con iPhone y Xcode.
+## Contrato de modelo
+En cada exportación guardar metadata: versión, SHA-256 del artefacto (para paquetes, manifiesto de archivos), arquitectura, formato, deployment target, shape, RGB, orientación, resize/crop, escala/normalización y dónde se aplica, nombres/tipos de entradas y salidas, logits o probabilidades, mapa ordenado índice -> species_id, umbral calibrado, licencia, métricas, versiones de herramientas y fixtures de paridad. Documentar tolerancias antes de comparar. Evitar duplicación de normalización entre Vision y modelo. Si exportación es paquete, incorporar a target Xcode explícitamente y comprobar compilación. No depender de rutas absolutas.
+## Validación
+Mismas fotos de referencia en Python y Swift; comparar scores y clases. Medir calentamiento y múltiples inferencias, registrar hardware y configuración. Probar modo avión, fotos locales, imagen inválida y desconocidos. No asumir acelerador concreto.

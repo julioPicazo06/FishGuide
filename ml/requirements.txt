@@ -1,0 +1,1 @@
+# Pending F00-03: verify Python, macOS, PyTorch and coremltools compatibility; pin tested versions only.
